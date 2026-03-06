@@ -5,12 +5,12 @@
 Global Routing Operations                                     P. Lucente
 Internet-Draft                                                C. Cardona
 Updates: 7854 (if approved)                                          NTT
-Intended status: Standards Track                            2 March 2026
-Expires: 3 September 2026
+Intended status: Standards Track                            6 March 2026
+Expires: 7 September 2026
 
 
        Logging of routing events in BGP Monitoring Protocol (BMP)
-                       draft-ietf-grow-bmp-rel-05
+                       draft-ietf-grow-bmp-rel-06
 
 Abstract
 
@@ -36,7 +36,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 3 September 2026.
+   This Internet-Draft will expire on 7 September 2026.
 
 Copyright Notice
 
@@ -53,7 +53,7 @@ Copyright Notice
 
 
 
-Lucente & Cardona       Expires 3 September 2026                [Page 1]
+Lucente & Cardona       Expires 7 September 2026                [Page 1]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -109,7 +109,7 @@ Table of Contents
 
 
 
-Lucente & Cardona       Expires 3 September 2026                [Page 2]
+Lucente & Cardona       Expires 7 September 2026                [Page 2]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -165,7 +165,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026                [Page 3]
+Lucente & Cardona       Expires 7 September 2026                [Page 3]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -221,7 +221,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026                [Page 4]
+Lucente & Cardona       Expires 7 September 2026                [Page 4]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -277,7 +277,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026                [Page 5]
+Lucente & Cardona       Expires 7 September 2026                [Page 5]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -333,7 +333,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026                [Page 6]
+Lucente & Cardona       Expires 7 September 2026                [Page 6]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -389,7 +389,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026                [Page 7]
+Lucente & Cardona       Expires 7 September 2026                [Page 7]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -445,7 +445,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026                [Page 8]
+Lucente & Cardona       Expires 7 September 2026                [Page 8]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -501,7 +501,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026                [Page 9]
+Lucente & Cardona       Expires 7 September 2026                [Page 9]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -557,7 +557,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026               [Page 10]
+Lucente & Cardona       Expires 7 September 2026               [Page 10]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -613,7 +613,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026               [Page 11]
+Lucente & Cardona       Expires 7 September 2026               [Page 11]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -669,7 +669,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026               [Page 12]
+Lucente & Cardona       Expires 7 September 2026               [Page 12]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -725,7 +725,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026               [Page 13]
+Lucente & Cardona       Expires 7 September 2026               [Page 13]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -781,14 +781,14 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026               [Page 14]
+Lucente & Cardona       Expires 7 September 2026               [Page 14]
 
 Internet-Draft                   BMP REL                      March 2026
 
 
-              Progress, Internet-Draft, draft-ietf-idr-bgp-model-18, 21
-              October 2024, <https://datatracker.ietf.org/doc/html/
-              draft-ietf-idr-bgp-model-18>.
+              Progress, Internet-Draft, draft-ietf-idr-bgp-model-19, 2
+              March 2026, <https://datatracker.ietf.org/doc/html/draft-
+              ietf-idr-bgp-model-19>.
 
    [I-D.ietf-sidrops-aspa-verification]
               Azimov, A., Bogomazov, E., Bush, R., Patel, K., Snijders,
@@ -837,7 +837,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026               [Page 15]
+Lucente & Cardona       Expires 7 September 2026               [Page 15]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -893,7 +893,7 @@ Appendix A.  Wire Format examples
 
 
 
-Lucente & Cardona       Expires 3 September 2026               [Page 16]
+Lucente & Cardona       Expires 7 September 2026               [Page 16]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -949,7 +949,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 3 September 2026               [Page 17]
+Lucente & Cardona       Expires 7 September 2026               [Page 17]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -1005,4 +1005,4 @@ Authors' Addresses
 
 
 
-Lucente & Cardona       Expires 3 September 2026               [Page 18]
+Lucente & Cardona       Expires 7 September 2026               [Page 18]

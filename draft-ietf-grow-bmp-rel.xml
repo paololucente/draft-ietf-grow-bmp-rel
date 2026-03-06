@@ -60,9 +60,9 @@
 <?rfc compact="yes" ?>
 <?rfc subcompact="no" ?>
 
-<rfc category="std" docName="draft-ietf-grow-bmp-rel-05"
+<rfc category="std" docName="draft-ietf-grow-bmp-rel-06"
      ipr="trust200902" submissionType="IETF"
-     updates="7854">
+     updates="7854" consensus="true">
 
     <front>
         <title abbrev="BMP REL">
@@ -76,7 +76,6 @@
                     <street>Veemweg 23</street>
                     <city>Barneveld</city>
                     <code>3771</code>
-                    <region>MT</region>
                     <country>NL</country>
                 </postal>
                 <email>paolo@ntt.net</email>
