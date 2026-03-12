@@ -27,10 +27,10 @@
 	<!ENTITY IANA_REL_CODE_VALIDATION "8">
 	<!ENTITY IANA_REL_CODE_MALFORMED_PACKET "9">
 
-	<!ENTITY IANA_REL_CODE_ER_LOG_ACTION "0x0001">
-	<!ENTITY IANA_REL_CODE_ER_POLICY_DISCARD "0x0002">
-	<!ENTITY IANA_REL_CODE_ER_VALIDATION_STATE_CHANGE "0x0004">
-	<!ENTITY IANA_REL_CODE_ER_MALFORMED_PACKET "0x0008">
+	<!ENTITY IANA_REL_CODE_ER_LOG_ACTION "0x01">
+	<!ENTITY IANA_REL_CODE_ER_POLICY_DISCARD "0x02">
+	<!ENTITY IANA_REL_CODE_ER_VALIDATION_STATE_CHANGE "0x04">
+	<!ENTITY IANA_REL_CODE_ER_MALFORMED_PACKET "0x08">
 
 	<!ENTITY IANA_REL_CODE_LA_CONFIG "1">
 	<!ENTITY IANA_REL_CODE_LA_UNSTABLE "2">
@@ -680,15 +680,15 @@
 			</t>
 		</list>
 		<t>
-			Values 0 through 16383 MUST be assigned using the Standards Action policy as
+			Values 0 through 16383 is to be assigned using the Standards Action policy as
 			defined in <xref target="RFC8126">Section 4.9 of</xref>; values 16384 through
-			32767 MUST be assigned using the First Come First Served policy as defined in
+			32767 is to be assigned using the First Come First Served policy as defined in
 			<xref target="RFC8126">Section 4.4 of</xref>. The upper bound of the registry
 			is 65535. Value 65535 is Reserved.
 		</t>
 		</section>
 		<section>
-			<name>Event Reason TLV Registry</name>
+			<name>BMP Event Reason TLV Registry</name>
 	    		<t>
 				TLV Type consists of a code point (unsigned 8-bit value) and is defined
 				in <xref target="EventReasonTLV"/>. Initial allocations are as follows:
@@ -708,15 +708,15 @@
 				</t>
 			</list>
 			<t>
-				Values 0 through 63 MUST be assigned using the Standards Action policy as
+				Values 0 through 63 is to be assigned using the Standards Action policy as
 				defined in <xref target="RFC8126">Section 4.9 of</xref>; values 64 through
-				127 MUST be assigned using the First Come First Served policy as defined in
+				127 is to be assigned using the First Come First Served policy as defined in
 				<xref target="RFC8126">Section 4.4 of</xref>. The upper bound of the registry
 				is 255. Values 0 and 255 are Reserved.
 			</t>
 		</section>
 		<section>
-			<name>Log Action TLV Registry</name>
+			<name>BMP Log Action TLV Registry</name>
 	    		<t>
 				TLV Type consists of a code point (unsigned 8-bit value) and is defined
 				in <xref target="LogActionTLV"/>. Initial allocations are as follows:
@@ -736,16 +736,16 @@
 				</t>
 			</list>
 			<t>
-				Values 0 through 63 MUST be assigned using the Standards Action policy as
+				Values 0 through 63 is to be assigned using the Standards Action policy as
 				defined in <xref target="RFC8126">Section 4.9 of</xref>; values 64 through
-				127 MUST be assigned using the First Come First Served policy as defined in
+				127 is to be assigned using the First Come First Served policy as defined in
 				<xref target="RFC8126">Section 4.4 of</xref>. The upper bound of the registry
 				is 255. Values 0 and 255 are Reserved.
 			</t>
 		</section>
       
 		<section>
-			<name>Policy Discard TLV Registry</name>
+			<name>BMP Policy Discard TLV Registry</name>
 	    		<t>
 				TLV Type consists of a code point (unsigned 8-bit value) and is defined
 				in <xref target="PolicyDiscardTLV"/>. Initial allocations are as follows:
@@ -759,16 +759,16 @@
 				</t>
 			</list>
 			<t>
-				Values 0 through 63 MUST be assigned using the Standards Action policy as
+				Values 0 through 63 is to be assigned using the Standards Action policy as
 				defined in <xref target="RFC8126">Section 4.9 of</xref>; values 64 through
-				127 MUST be assigned using the First Come First Served policy as defined in
+				127 is to be assigned using the First Come First Served policy as defined in
 				<xref target="RFC8126">Section 4.4 of</xref>. The upper bound of the registry
 				is 255. Values 0 and 255 are Reserved.
 			</t>
 		</section>
 
 		<section>
-			<name>Validation State Change TLV Registry</name>
+			<name>BMP Validation State Change TLV Registry</name>
 	    		<t>
 				TLV Type consists of a code point (unsigned 8-bit value) and is defined in
 				<xref target="ValidationStateChangeTLV"/>. Initial allocations are as follows:
@@ -788,15 +788,15 @@
 				</t>
 			</list>
 			<t>
-				Values 0 through 63 MUST be assigned using the Standards Action policy as
+				Values 0 through 63 is to be assigned using the Standards Action policy as
 				defined in <xref target="RFC8126">Section 4.9 of</xref>; values 64 through
-				127 MUST be assigned using the First Come First Served policy as defined in
+				127 is to be assigned using the First Come First Served policy as defined in
 				<xref target="RFC8126">Section 4.4 of</xref>. The upper bound of the registry
 				is 255. Values 0 and 255 are Reserved.
 			</t>
 		</section>
 		<section>
-			<name>Validation State Change Type Sub-TLV Registry</name>
+			<name>BMP Validation State Change Type Sub-TLV Registry</name>
 	    		<t>
 				TLV Type consists of a code point (unsigned 8-bit value) and is defined in
 				<xref target="ValidationStateChangeTLV"/>. Initial allocations are as follows:
@@ -813,16 +813,16 @@
 				</t>
 			</list>
 			<t>
-				Values 0 through 63 MUST be assigned using the Standards Action policy as
+				Values 0 through 63 is to be assigned using the Standards Action policy as
 				defined in <xref target="RFC8126">Section 4.9 of</xref>; values 64 through
-				127 MUST be assigned using the First Come First Served policy as defined in
+				127 is to be assigned using the First Come First Served policy as defined in
 				<xref target="RFC8126">Section 4.4 of</xref>. The upper bound of the registry
 				is 255. Values 0 and 255 are Reserved.
 			</t>
 		</section>
 
 		<section>
-			<name>Validation State Change Reason Sub-TLV Registry</name>
+			<name>BMP Validation State Change Reason Sub-TLV Registry</name>
 	    		<t>
 				The registry consists of a unsigned 8-bit code point and is defined in
 				<xref target="VSCReasonSubTLV"/>. Initial allocations are as follows:
@@ -836,16 +836,16 @@
 				</t>
 			</list>
 			<t>
-				Values 0 through 63 MUST be assigned using the Standards Action policy as
+				Values 0 through 63 is to be assigned using the Standards Action policy as
 				defined in <xref target="RFC8126">Section 4.9 of</xref>; values 64 through
-				127 MUST be assigned using the First Come First Served policy as defined in
+				127 is to be assigned using the First Come First Served policy as defined in
 				<xref target="RFC8126">Section 4.4 of</xref>. The upper bound of the registry
 				is 255. Value 0 is Reserved.
 			</t>
 		</section>
 
 		<section>
-			<name>Malformed Packet TLV Registry</name>
+			<name>BMP Malformed Packet TLV Registry</name>
 	    		<t>
 				TLV Type consists of a code point (unsigned 8-bit value) and is defined in
 				<xref target="MalformedPacketTLV"/>. Initial allocations are as follows:
@@ -856,9 +856,9 @@
 				</t>
 			</list>
 			<t>
-				Values 0 through 63 MUST be assigned using the Standards Action policy as
+				Values 0 through 63 is to be assigned using the Standards Action policy as
 				defined in <xref target="RFC8126">Section 4.9 of</xref>; values 64 through
-				127 MUST be assigned using the First Come First Served policy as defined in
+				127 is to be assigned using the First Come First Served policy as defined in
 				<xref target="RFC8126">Section 4.4 of</xref>. The upper bound of the registry
 				is 255. Values 0 and 255 are Reserved.
 			</t>

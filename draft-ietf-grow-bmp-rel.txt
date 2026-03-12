@@ -5,8 +5,8 @@
 Global Routing Operations                                     P. Lucente
 Internet-Draft                                                C. Cardona
 Updates: 7854 (if approved)                                          NTT
-Intended status: Standards Track                            9 March 2026
-Expires: 10 September 2026
+Intended status: Standards Track                           12 March 2026
+Expires: 13 September 2026
 
 
        Logging of routing events in BGP Monitoring Protocol (BMP)
@@ -36,7 +36,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 10 September 2026.
+   This Internet-Draft will expire on 13 September 2026.
 
 Copyright Notice
 
@@ -53,7 +53,7 @@ Copyright Notice
 
 
 
-Lucente & Cardona       Expires 10 September 2026               [Page 1]
+Lucente & Cardona       Expires 13 September 2026               [Page 1]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -93,13 +93,13 @@ Table of Contents
    6.  Security Considerations . . . . . . . . . . . . . . . . . . .  11
    7.  IANA Considerations . . . . . . . . . . . . . . . . . . . . .  11
      7.1.  BMP Route Event Logging TLVs Registry . . . . . . . . . .  11
-     7.2.  Event Reason TLV Registry . . . . . . . . . . . . . . . .  12
-     7.3.  Log Action TLV Registry . . . . . . . . . . . . . . . . .  12
-     7.4.  Policy Discard TLV Registry . . . . . . . . . . . . . . .  13
-     7.5.  Validation State Change TLV Registry  . . . . . . . . . .  13
-     7.6.  Validation State Change Type Sub-TLV Registry . . . . . .  13
-     7.7.  Validation State Change Reason Sub-TLV Registry . . . . .  14
-     7.8.  Malformed Packet TLV Registry . . . . . . . . . . . . . .  14
+     7.2.  BMP Event Reason TLV Registry . . . . . . . . . . . . . .  12
+     7.3.  BMP Log Action TLV Registry . . . . . . . . . . . . . . .  12
+     7.4.  BMP Policy Discard TLV Registry . . . . . . . . . . . . .  13
+     7.5.  BMP Validation State Change TLV Registry  . . . . . . . .  13
+     7.6.  BMP Validation State Change Type Sub-TLV Registry . . . .  13
+     7.7.  BMP Validation State Change Reason Sub-TLV Registry . . .  14
+     7.8.  BMP Malformed Packet TLV Registry . . . . . . . . . . . .  14
    8.  References  . . . . . . . . . . . . . . . . . . . . . . . . .  14
    Appendix A.  Wire Format examples . . . . . . . . . . . . . . . .  16
    Acknowledgements  . . . . . . . . . . . . . . . . . . . . . . . .  18
@@ -109,7 +109,7 @@ Table of Contents
 
 
 
-Lucente & Cardona       Expires 10 September 2026               [Page 2]
+Lucente & Cardona       Expires 13 September 2026               [Page 2]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -165,7 +165,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026               [Page 3]
+Lucente & Cardona       Expires 13 September 2026               [Page 3]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -221,7 +221,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026               [Page 4]
+Lucente & Cardona       Expires 13 September 2026               [Page 4]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -277,7 +277,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026               [Page 5]
+Lucente & Cardona       Expires 13 September 2026               [Page 5]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -333,7 +333,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026               [Page 6]
+Lucente & Cardona       Expires 13 September 2026               [Page 6]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -344,20 +344,20 @@ Internet-Draft                   BMP REL                      March 2026
    reason code describing the type of the event.  The following reason
    codes are defined as part of the "Event Reason TLV" registry:
 
-                   +========+=========================+
-                   | Value  | Event Reason            |
-                   +========+=========================+
-                   | 0x0001 | Log Action              |
-                   +--------+-------------------------+
-                   | 0x0002 | Policy Discard          |
-                   +--------+-------------------------+
-                   | 0x0004 | Validation State Change |
-                   +--------+-------------------------+
-                   | 0x0008 | Malformed Packet        |
-                   +--------+-------------------------+
+                    +=======+=========================+
+                    | Value | Event Reason            |
+                    +=======+=========================+
+                    |  0x01 | Log Action              |
+                    +-------+-------------------------+
+                    |  0x02 | Policy Discard          |
+                    +-------+-------------------------+
+                    |  0x04 | Validation State Change |
+                    +-------+-------------------------+
+                    |  0x08 | Malformed Packet        |
+                    +-------+-------------------------+
 
-                      Table 1: IANA-Registered Event
-                                 Reasons
+                       Table 1: IANA-Registered Event
+                                  Reasons
 
 3.5.2.  Log Action TLV
 
@@ -389,7 +389,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026               [Page 7]
+Lucente & Cardona       Expires 13 September 2026               [Page 7]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -445,7 +445,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026               [Page 8]
+Lucente & Cardona       Expires 13 September 2026               [Page 8]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -501,7 +501,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026               [Page 9]
+Lucente & Cardona       Expires 13 September 2026               [Page 9]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -557,7 +557,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026              [Page 10]
+Lucente & Cardona       Expires 13 September 2026              [Page 10]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -613,7 +613,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026              [Page 11]
+Lucente & Cardona       Expires 13 September 2026              [Page 11]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -627,32 +627,32 @@ Internet-Draft                   BMP REL                      March 2026
    *  Type = 9: Reports a malformed BGP message indicating the reason.
       The value is defined in Section 3.5.5.
 
-   Values 0 through 16383 MUST be assigned using the Standards Action
+   Values 0 through 16383 is to be assigned using the Standards Action
    policy as defined in Section 4.9 of [RFC8126]; values 16384 through
-   32767 MUST be assigned using the First Come First Served policy as
+   32767 is to be assigned using the First Come First Served policy as
    defined in Section 4.4 of [RFC8126].  The upper bound of the registry
    is 65535.  Value 65535 is Reserved.
 
-7.2.  Event Reason TLV Registry
+7.2.  BMP Event Reason TLV Registry
 
    TLV Type consists of a code point (unsigned 8-bit value) and is
    defined in Section 3.5.1.  Initial allocations are as follows:
 
-      Type = 0x0001: Log Action reason.
+      Type = 0x01: Log Action reason.
 
-      Type = 0x0002: Policy Discard reason.
+      Type = 0x02: Policy Discard reason.
 
-      Type = 0x0004: Validation State Change reason.
+      Type = 0x04: Validation State Change reason.
 
-      Type = 0x0008: Malformed Packet reason.
+      Type = 0x08: Malformed Packet reason.
 
-   Values 0 through 63 MUST be assigned using the Standards Action
+   Values 0 through 63 is to be assigned using the Standards Action
    policy as defined in Section 4.9 of [RFC8126]; values 64 through 127
-   MUST be assigned using the First Come First Served policy as defined
+   is to be assigned using the First Come First Served policy as defined
    in Section 4.4 of [RFC8126].  The upper bound of the registry is 255.
    Values 0 and 255 are Reserved.
 
-7.3.  Log Action TLV Registry
+7.3.  BMP Log Action TLV Registry
 
    TLV Type consists of a code point (unsigned 8-bit value) and is
    defined in Section 3.5.2.  Initial allocations are as follows:
@@ -669,18 +669,18 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026              [Page 12]
+Lucente & Cardona       Expires 13 September 2026              [Page 12]
 
 Internet-Draft                   BMP REL                      March 2026
 
 
-   Values 0 through 63 MUST be assigned using the Standards Action
+   Values 0 through 63 is to be assigned using the Standards Action
    policy as defined in Section 4.9 of [RFC8126]; values 64 through 127
-   MUST be assigned using the First Come First Served policy as defined
+   is to be assigned using the First Come First Served policy as defined
    in Section 4.4 of [RFC8126].  The upper bound of the registry is 255.
    Values 0 and 255 are Reserved.
 
-7.4.  Policy Discard TLV Registry
+7.4.  BMP Policy Discard TLV Registry
 
    TLV Type consists of a code point (unsigned 8-bit value) and is
    defined in Section 3.5.3.  Initial allocations are as follows:
@@ -689,13 +689,13 @@ Internet-Draft                   BMP REL                      March 2026
 
       Type = 2: Structured (policy and statement, null-terminated)
 
-   Values 0 through 63 MUST be assigned using the Standards Action
+   Values 0 through 63 is to be assigned using the Standards Action
    policy as defined in Section 4.9 of [RFC8126]; values 64 through 127
-   MUST be assigned using the First Come First Served policy as defined
+   is to be assigned using the First Come First Served policy as defined
    in Section 4.4 of [RFC8126].  The upper bound of the registry is 255.
    Values 0 and 255 are Reserved.
 
-7.5.  Validation State Change TLV Registry
+7.5.  BMP Validation State Change TLV Registry
 
    TLV Type consists of a code point (unsigned 8-bit value) and is
    defined in Section 3.5.4.  Initial allocations are as follows:
@@ -709,13 +709,13 @@ Internet-Draft                   BMP REL                      March 2026
       Type = 3: RPKI Cache Context Sub-TLV.  Helps correlating
       validation events to RPKI cache activity.
 
-   Values 0 through 63 MUST be assigned using the Standards Action
+   Values 0 through 63 is to be assigned using the Standards Action
    policy as defined in Section 4.9 of [RFC8126]; values 64 through 127
-   MUST be assigned using the First Come First Served policy as defined
+   is to be assigned using the First Come First Served policy as defined
    in Section 4.4 of [RFC8126].  The upper bound of the registry is 255.
    Values 0 and 255 are Reserved.
 
-7.6.  Validation State Change Type Sub-TLV Registry
+7.6.  BMP Validation State Change Type Sub-TLV Registry
 
    TLV Type consists of a code point (unsigned 8-bit value) and is
    defined in Section 3.5.4.  Initial allocations are as follows:
@@ -725,7 +725,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026              [Page 13]
+Lucente & Cardona       Expires 13 September 2026              [Page 13]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -734,13 +734,13 @@ Internet-Draft                   BMP REL                      March 2026
 
       Type = 3: RPKI Valid
 
-   Values 0 through 63 MUST be assigned using the Standards Action
+   Values 0 through 63 is to be assigned using the Standards Action
    policy as defined in Section 4.9 of [RFC8126]; values 64 through 127
-   MUST be assigned using the First Come First Served policy as defined
+   is to be assigned using the First Come First Served policy as defined
    in Section 4.4 of [RFC8126].  The upper bound of the registry is 255.
    Values 0 and 255 are Reserved.
 
-7.7.  Validation State Change Reason Sub-TLV Registry
+7.7.  BMP Validation State Change Reason Sub-TLV Registry
 
    The registry consists of a unsigned 8-bit code point and is defined
    in Section 3.5.4.1.  Initial allocations are as follows:
@@ -749,22 +749,22 @@ Internet-Draft                   BMP REL                      March 2026
 
    *  Code = 0x02: Max Length Violation
 
-   Values 0 through 63 MUST be assigned using the Standards Action
+   Values 0 through 63 is to be assigned using the Standards Action
    policy as defined in Section 4.9 of [RFC8126]; values 64 through 127
-   MUST be assigned using the First Come First Served policy as defined
+   is to be assigned using the First Come First Served policy as defined
    in Section 4.4 of [RFC8126].  The upper bound of the registry is 255.
    Value 0 is Reserved.
 
-7.8.  Malformed Packet TLV Registry
+7.8.  BMP Malformed Packet TLV Registry
 
    TLV Type consists of a code point (unsigned 8-bit value) and is
    defined in Section 3.5.5.  Initial allocations are as follows:
 
       Type = 1: Errored PDU (treated-as-withdraw per RFC 7606)
 
-   Values 0 through 63 MUST be assigned using the Standards Action
+   Values 0 through 63 is to be assigned using the Standards Action
    policy as defined in Section 4.9 of [RFC8126]; values 64 through 127
-   MUST be assigned using the First Come First Served policy as defined
+   is to be assigned using the First Come First Served policy as defined
    in Section 4.4 of [RFC8126].  The upper bound of the registry is 255.
    Values 0 and 255 are Reserved.
 
@@ -781,7 +781,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026              [Page 14]
+Lucente & Cardona       Expires 13 September 2026              [Page 14]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -795,12 +795,11 @@ Internet-Draft                   BMP REL                      March 2026
               bmp-path-marking-tlv-04>.
 
    [I-D.ietf-grow-bmp-tlv]
-              Lucente, P. and Y. Gu, "BMP v4: TLV Support for BGP
-              Monitoring Protocol (BMP) Route Monitoring and Peer Down
-              Messages", Work in Progress, Internet-Draft, draft-ietf-
-              grow-bmp-tlv-19, 10 October 2025,
-              <https://datatracker.ietf.org/doc/html/draft-ietf-grow-
-              bmp-tlv-19>.
+              Lucente, P., Gu, Y., Younsi, M., and P. Francois, "BMP v4:
+              Extended TLV Support for BGP Monitoring Protocol (BMP)",
+              Work in Progress, Internet-Draft, draft-ietf-grow-bmp-tlv-
+              20, 2 March 2026, <https://datatracker.ietf.org/doc/html/
+              draft-ietf-grow-bmp-tlv-20>.
 
    [I-D.ietf-idr-bgp-model]
               Jethanandani, M., Patel, K., Hares, S., and J. Haas, "YANG
@@ -837,7 +836,8 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026              [Page 15]
+
+Lucente & Cardona       Expires 13 September 2026              [Page 15]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -893,7 +893,7 @@ Appendix A.  Wire Format examples
 
 
 
-Lucente & Cardona       Expires 10 September 2026              [Page 16]
+Lucente & Cardona       Expires 13 September 2026              [Page 16]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -949,7 +949,7 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 10 September 2026              [Page 17]
+Lucente & Cardona       Expires 13 September 2026              [Page 17]
 
 Internet-Draft                   BMP REL                      March 2026
 
@@ -1005,4 +1005,4 @@ Authors' Addresses
 
 
 
-Lucente & Cardona       Expires 10 September 2026              [Page 18]
+Lucente & Cardona       Expires 13 September 2026              [Page 18]
