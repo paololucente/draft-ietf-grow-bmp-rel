@@ -639,44 +639,34 @@
 		</t>
 		<list style="symbols">
 			<t>
-				Type = &IANA_REL_CODE_RESERVED0;: Reserved for future use.
+				Type = &IANA_REL_CODE_RESERVED0;: Reserved for future use
 			</t>
 			<t>
-				Type = &IANA_REL_CODE_SP;: Support for Stateless Parsing TLV. The
-				value is defined in <xref target="I-D.ietf-grow-bmp-tlv">Section
-				5.2.3 of</xref>.
+				Type = &IANA_REL_CODE_SP;: Stateless Parsing TLV
 			</t>
 			<t>
-				Type = &IANA_REL_CODE_GROUP;: Support for grouping of TLVs. The
-				value is defined in <xref target="I-D.ietf-grow-bmp-tlv">Section
-				5.2.1 of</xref>.
+				Type = &IANA_REL_CODE_GROUP;: Group TLV
 			</t>
 			<t>
-				Type = &IANA_REL_CODE_RESERVED3;: Reserved for future use.
+				Type = &IANA_REL_CODE_RESERVED3;: Reserved for future use
 			</t>
 			<t>
-				Type = &IANA_REL_CODE_BGP_PDU;: Support for BGP Message TLV. The
-				value is defined in <xref target="RELStruct"/> 
+				Type = &IANA_REL_CODE_BGP_PDU;: BGP Message TLV
 			</t>
 			<t>
-				Type = &IANA_REL_CODE_EVENT_REASON;: Indicates IANA-registered
-				reason code for event. The value is defined in <xref target="EventReasonTLV"/>.
+				Type = &IANA_REL_CODE_EVENT_REASON;: Event Reason TLV
 			</t>
 			<t>
-				Type = &IANA_REL_CODE_LOG_ACTION;: Describes specific logging actions.
-				The value is defined in <xref target="LogActionTLV"/>. 
+				Type = &IANA_REL_CODE_LOG_ACTION;: Log Action TLV
 			</t>
 			<t>
-				Type = &IANA_REL_CODE_POLICY_DISCARD;: Indicates NLRI discarded due
-				to routing policy. The value is defined in <xref target="PolicyDiscardTLV"/>.
+				Type = &IANA_REL_CODE_POLICY_DISCARD;: Policy Discard TLV
 			</t>
 			<t>
-				Type = &IANA_REL_CODE_VALIDATION;: Marks validation-related state changes
-				(e.g., RPKI invalidation). The value is defined in <xref target="ValidationStateChangeTLV"/>.
+				Type = &IANA_REL_CODE_VALIDATION;: Validation State Change TLV
 			</t>
 			<t>
-				Type = &IANA_REL_CODE_MALFORMED_PACKET;: Reports a malformed BGP
-				message indicating the reason. The value is defined in <xref target="MalformedPacketTLV"/>.
+				Type = &IANA_REL_CODE_MALFORMED_PACKET;: Malformed Packet TLV
 			</t>
 		</list>
 		<t>
@@ -695,16 +685,16 @@
 			</t>
 			<list>
 				<t>
-					Type = &IANA_REL_CODE_ER_LOG_ACTION;: Log Action reason.
+					Type = &IANA_REL_CODE_ER_LOG_ACTION;: Log Action
 				</t>
 				<t>
-					Type = &IANA_REL_CODE_ER_POLICY_DISCARD;: Policy Discard reason.
+					Type = &IANA_REL_CODE_ER_POLICY_DISCARD;: Policy Discard
 				</t>
 				<t>
-					Type = &IANA_REL_CODE_ER_VALIDATION_STATE_CHANGE;: Validation State Change reason.
+					Type = &IANA_REL_CODE_ER_VALIDATION_STATE_CHANGE;: Validation State Change
 				</t>
 				<t>
-					Type = &IANA_REL_CODE_ER_MALFORMED_PACKET;: Malformed Packet reason.
+					Type = &IANA_REL_CODE_ER_MALFORMED_PACKET;: Malformed Packet
 				</t>
 			</list>
 			<t>
@@ -723,10 +713,10 @@
 			</t>
 			<list>
 				<t>
-					Type = &IANA_REL_CODE_LA_CONFIG;: Config (prefix logged due to configuration).
+					Type = &IANA_REL_CODE_LA_CONFIG;: Config (prefix logged due to configuration)
 				</t>
 				<t>
-					Type = &IANA_REL_CODE_LA_UNSTABLE;: Route unstable.
+					Type = &IANA_REL_CODE_LA_UNSTABLE;: Route unstable
 				</t>
 				<t>
 					Type = &IANA_REL_CODE_LA_CWB;: Crossed Warning Bound
@@ -775,16 +765,13 @@
 			</t>
 			<list>
 				<t>
-					Type = &IANA_REL_VSC_TYPE_TLV;: Type Sub-TLV. Indicates the type of
-					validation state change.
+					Type = &IANA_REL_VSC_TYPE_TLV;: Type Sub-TLV
 				</t>
 				<t>
-					Type = &IANA_REL_VSC_REASON_TLV;: Reason Sub-TLV. Provides extra
-					information about the validation state change.
+					Type = &IANA_REL_VSC_REASON_TLV;: Reason Sub-TLV
 				</t>
 				<t>
-					Type = &IANA_REL_VSC_RPKI_CACHE_CONTEXT_TLV;: RPKI Cache Context Sub-TLV.
-					Helps correlating validation events to RPKI cache activity.
+					Type = &IANA_REL_VSC_RPKI_CACHE_CONTEXT_TLV;: RPKI Cache Context Sub-TLV
 				</t>
 			</list>
 			<t>
