@@ -101,11 +101,11 @@ Table of Contents
      7.7.  BMP Validation State Change Reason Sub-TLV Registry . . .  14
      7.8.  BMP Malformed Packet TLV Registry . . . . . . . . . . . .  14
    8.  References  . . . . . . . . . . . . . . . . . . . . . . . . .  14
+     8.1.  Normative References  . . . . . . . . . . . . . . . . . .  14
+     8.2.  Informative References  . . . . . . . . . . . . . . . . .  15
    Appendix A.  Wire Format examples . . . . . . . . . . . . . . . .  16
    Acknowledgements  . . . . . . . . . . . . . . . . . . . . . . . .  18
    Authors' Addresses  . . . . . . . . . . . . . . . . . . . . . . .  18
-
-
 
 
 
@@ -760,6 +760,53 @@ Internet-Draft                   BMP REL                  September 2026
 
 8.  References
 
+8.1.  Normative References
+
+   [RFC2119]  Bradner, S., "Key words for use in RFCs to Indicate
+              Requirement Levels", BCP 14, RFC 2119,
+              DOI 10.17487/RFC2119, March 1997,
+              <https://www.rfc-editor.org/info/rfc2119>.
+
+   [RFC4271]  Rekhter, Y., Ed., Li, T., Ed., and S. Hares, Ed., "A
+              Border Gateway Protocol 4 (BGP-4)", RFC 4271,
+              DOI 10.17487/RFC4271, January 2006,
+              <https://www.rfc-editor.org/info/rfc4271>.
+
+   [RFC7854]  Scudder, J., Ed., Fernando, R., and S. Stuart, "BGP
+              Monitoring Protocol (BMP)", RFC 7854,
+              DOI 10.17487/RFC7854, June 2016,
+              <https://www.rfc-editor.org/info/rfc7854>.
+
+
+
+
+
+Lucente & Cardona         Expires 6 March 2027                 [Page 14]
+
+Internet-Draft                   BMP REL                  September 2026
+
+
+   [RFC8126]  Cotton, M., Leiba, B., and T. Narten, "Guidelines for
+              Writing an IANA Considerations Section in RFCs", BCP 26,
+              RFC 8126, DOI 10.17487/RFC8126, June 2017,
+              <https://www.rfc-editor.org/info/rfc8126>.
+
+   [RFC8174]  Leiba, B., "Ambiguity of Uppercase vs Lowercase in RFC
+              2119 Key Words", BCP 14, RFC 8174, DOI 10.17487/RFC8174,
+              May 2017, <https://www.rfc-editor.org/info/rfc8174>.
+
+   [RFC8671]  Evens, T., Bayraktar, S., Lucente, P., Mi, P., and S.
+              Zhuang, "Support for Adj-RIB-Out in the BGP Monitoring
+              Protocol (BMP)", RFC 8671, DOI 10.17487/RFC8671, November
+              2019, <https://www.rfc-editor.org/info/rfc8671>.
+
+   [RFC9069]  Evens, T., Bayraktar, S., Bhardwaj, M., and P. Lucente,
+              "Support for Local RIB in the BGP Monitoring Protocol
+              (BMP)", RFC 9069, DOI 10.17487/RFC9069, February 2022,
+              <https://www.rfc-editor.org/info/rfc9069>.
+
+8.2.  Informative References
+
    [I-D.ietf-grow-bmp-bgp-rib-stats]
               Srivastava, M., Liu, Y., Lin, C., and J. Li, "Advanced BGP
               Monitoring Protocol (BMP) Statistics Types", Work in
@@ -776,22 +823,24 @@ Internet-Draft                   BMP REL                  September 2026
               <https://datatracker.ietf.org/doc/html/draft-ietf-grow-
               bmp-path-marking-tlv-05>.
 
-
-
-
-
-
-Lucente & Cardona         Expires 6 March 2027                 [Page 14]
-
-Internet-Draft                   BMP REL                  September 2026
-
-
    [I-D.ietf-grow-bmp-tlv]
               Lucente, P., Gu, Y., Younsi, M., and P. Francois, "BMP v4:
               Extended TLV Support for BGP Monitoring Protocol (BMP)",
               Work in Progress, Internet-Draft, draft-ietf-grow-bmp-tlv-
               21, 21 July 2026, <https://datatracker.ietf.org/doc/html/
               draft-ietf-grow-bmp-tlv-21>.
+
+
+
+
+
+
+
+
+Lucente & Cardona         Expires 6 March 2027                 [Page 15]
+
+Internet-Draft                   BMP REL                  September 2026
+
 
    [I-D.ietf-idr-bgp-model]
               Jethanandani, M., Patel, K., Hares, S., and J. Haas, "YANG
@@ -809,61 +858,19 @@ Internet-Draft                   BMP REL                  September 2026
               <https://datatracker.ietf.org/doc/html/draft-ietf-sidrops-
               aspa-verification-28>.
 
-   [RFC2119]  Bradner, S., "Key words for use in RFCs to Indicate
-              Requirement Levels", BCP 14, RFC 2119,
-              DOI 10.17487/RFC2119, March 1997,
-              <https://www.rfc-editor.org/info/rfc2119>.
-
-   [RFC4271]  Rekhter, Y., Ed., Li, T., Ed., and S. Hares, Ed., "A
-              Border Gateway Protocol 4 (BGP-4)", RFC 4271,
-              DOI 10.17487/RFC4271, January 2006,
-              <https://www.rfc-editor.org/info/rfc4271>.
-
    [RFC7606]  Chen, E., Ed., Scudder, J., Ed., Mohapatra, P., and K.
               Patel, "Revised Error Handling for BGP UPDATE Messages",
               RFC 7606, DOI 10.17487/RFC7606, August 2015,
               <https://www.rfc-editor.org/info/rfc7606>.
-
-   [RFC7854]  Scudder, J., Ed., Fernando, R., and S. Stuart, "BGP
-              Monitoring Protocol (BMP)", RFC 7854,
-              DOI 10.17487/RFC7854, June 2016,
-              <https://www.rfc-editor.org/info/rfc7854>.
-
-   [RFC8126]  Cotton, M., Leiba, B., and T. Narten, "Guidelines for
-              Writing an IANA Considerations Section in RFCs", BCP 26,
-              RFC 8126, DOI 10.17487/RFC8126, June 2017,
-              <https://www.rfc-editor.org/info/rfc8126>.
-
-
-
-
-Lucente & Cardona         Expires 6 March 2027                 [Page 15]
-
-Internet-Draft                   BMP REL                  September 2026
-
-
-   [RFC8174]  Leiba, B., "Ambiguity of Uppercase vs Lowercase in RFC
-              2119 Key Words", BCP 14, RFC 8174, DOI 10.17487/RFC8174,
-              May 2017, <https://www.rfc-editor.org/info/rfc8174>.
 
    [RFC8210]  Bush, R. and R. Austein, "The Resource Public Key
               Infrastructure (RPKI) to Router Protocol, Version 1",
               RFC 8210, DOI 10.17487/RFC8210, September 2017,
               <https://www.rfc-editor.org/info/rfc8210>.
 
-   [RFC8671]  Evens, T., Bayraktar, S., Lucente, P., Mi, P., and S.
-              Zhuang, "Support for Adj-RIB-Out in the BGP Monitoring
-              Protocol (BMP)", RFC 8671, DOI 10.17487/RFC8671, November
-              2019, <https://www.rfc-editor.org/info/rfc8671>.
-
    [RFC9067]  Qu, Y., Tantsura, J., Lindem, A., and X. Liu, "A YANG Data
               Model for Routing Policy", RFC 9067, DOI 10.17487/RFC9067,
               October 2021, <https://www.rfc-editor.org/info/rfc9067>.
-
-   [RFC9069]  Evens, T., Bayraktar, S., Bhardwaj, M., and P. Lucente,
-              "Support for Local RIB in the BGP Monitoring Protocol
-              (BMP)", RFC 9069, DOI 10.17487/RFC9069, February 2022,
-              <https://www.rfc-editor.org/info/rfc9069>.
 
    [RFC9582]  Snijders, J., Maddison, B., Lepinski, M., Kong, D., and S.
               Kent, "A Profile for Route Origin Authorizations (ROAs)",
@@ -883,13 +890,6 @@ Appendix A.  Wire Format examples
    +---------------------------------------------------------------+
    |                    Event Type Header                          |
    +-------------------------------+-------------------------------+
-   | Event Type = Routing (1)      |
-   +-------------------------------+
-
-   +---------------------------------------------------------------+
-   |                       Per-Peer Header                         |
-   +---------------------------------------------------------------+
-   | Peer Type | Flags (V,A,...) | Peer Distinguisher              |
 
 
 
@@ -898,6 +898,13 @@ Lucente & Cardona         Expires 6 March 2027                 [Page 16]
 Internet-Draft                   BMP REL                  September 2026
 
 
+   | Event Type = Routing (1)      |
+   +-------------------------------+
+
+   +---------------------------------------------------------------+
+   |                       Per-Peer Header                         |
+   +---------------------------------------------------------------+
+   | Peer Type | Flags (V,A,...) | Peer Distinguisher              |
    +---------------------------------------------------------------+
    | Peer Address (IPv4 or IPv6)                                   |
    +---------------------------------------------------------------+
@@ -939,13 +946,6 @@ Internet-Draft                   BMP REL                  September 2026
    | TLV: Policy Discard (Type = 7)                                |
    |   Length = L                                                  |
    |   Value:                                                      |
-   |     0x01                                                      |
-   |     "INBOUND-EDGE-FILTER" (UTF-8 string)                      |
-   +---------------------------------------------------------------+
-
-                 Figure 1: Example of BMP REL Routing Event
-
-
 
 
 
@@ -953,6 +953,12 @@ Lucente & Cardona         Expires 6 March 2027                 [Page 17]
 
 Internet-Draft                   BMP REL                  September 2026
 
+
+   |     0x01                                                      |
+   |     "INBOUND-EDGE-FILTER" (UTF-8 string)                      |
+   +---------------------------------------------------------------+
+
+                 Figure 1: Example of BMP REL Routing Event
 
    +---------------------------------------------------------------+
    | BMP Common Header (Version=4, Msg Type=REL)                   |
@@ -992,12 +998,6 @@ Authors' Addresses
    08029 Barcelona
    Spain
    Email: camilo@ntt.net
-
-
-
-
-
-
 
 
 
