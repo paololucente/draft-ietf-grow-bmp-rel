@@ -47,6 +47,7 @@
 	<!ENTITY IANA_REL_CODE_VSC_T_RPKI_INVALID "1">
 	<!ENTITY IANA_REL_CODE_VSC_T_RPKI_COVERED_INVALID "2">
 	<!ENTITY IANA_REL_CODE_VSC_T_RPKI_VALID "3">
+	<!ENTITY IANA_REL_CODE_VSC_T_RPKI_NOTFOUND "4">
 
 	<!ENTITY IANA_REL_CODE_VSC_R_RPKI_ASOM "0x01">
 	<!ENTITY IANA_REL_CODE_VSC_R_RPKI_MLV "0x02">
@@ -63,7 +64,7 @@
 <?rfc compact="yes" ?>
 <?rfc subcompact="no" ?>
 
-<rfc category="std" docName="draft-ietf-grow-bmp-rel-06"
+<rfc category="std" docName="draft-ietf-grow-bmp-rel-07"
      ipr="trust200902" submissionType="IETF"
      updates="7854" consensus="true">
 
@@ -448,21 +449,25 @@
 		<t>
 		<list style="symbols">
 			<t>
-			Code = &IANA_REL_CODE_VSC_T_RPKI_INVALID;: RPKI Invalid. The
-			prefix is being marked as RPKI 'invalid' and either has no
-			coverage or it is unknown whether it has coverage by a valid
-			prefix.
+				Code = &IANA_REL_CODE_VSC_T_RPKI_INVALID;: RPKI Invalid. The
+				prefix is being marked as RPKI 'invalid' and either has no
+				coverage or it is unknown whether it has coverage by a valid
+				prefix.
 			</t>
 			<t>
-			Code = &IANA_REL_CODE_VSC_T_RPKI_COVERED_INVALID;: RPKI Invalid
-			with covering Valid prefix. The NLRI is being marked as RPKI
-			'invalid' but is covered by a Valid prefix.
+				Code = &IANA_REL_CODE_VSC_T_RPKI_COVERED_INVALID;: RPKI Invalid
+				with covering Valid prefix. The NLRI is being marked as RPKI
+				'invalid' but is covered by a Valid prefix.
 			</t>
 			<t>
-			Code = &IANA_REL_CODE_VSC_T_RPKI_VALID;: RPKI Valid. The prefix
-			validation state has transitioned to RPKI 'valid', for example
-			following an RPKI cache update that introduced or updated a matching
-			Route Origin Authorization (ROA).
+				Code = &IANA_REL_CODE_VSC_T_RPKI_VALID;: RPKI Valid. The prefix
+				validation state has transitioned to RPKI 'valid', for example
+				following an RPKI cache update that introduced or updated a
+				matching Route Origin Authorization (ROA).
+			</t>
+			<t>
+				Code = &IANA_REL_CODE_VSC_T_RPKI_NOTFOUND;: RPKI Not Found. The
+				prefix validation state has transitioned to RPKI 'Not Found'.
 			</t>
 		</list>
 		</t>
@@ -798,6 +803,9 @@
 				<t>
 					Type = &IANA_REL_CODE_VSC_T_RPKI_VALID;: RPKI Valid
 				</t>
+				<t>
+					Type = &IANA_REL_CODE_VSC_T_RPKI_NOTFOUND;: RPKI Not Found 
+				</t>
 			</list>
 			<t>
 				Values 0 through 63 is to be assigned using the Standards Action policy as
@@ -970,9 +978,10 @@
     <section anchor="Acknowledgements" title="Acknowledgements" numbered="no">
             <t>
 		The authors would like to thank Jeff Haas, Luuk Hendriks,
-		Ruediger Volk, Ahmed Elhassany, Thomas Graf, Ben Maddison and
-		Mukul Srivastava for their valuable input. The authors would
-		also like to thank Mike Booth for his review.
+		Ruediger Volk, Ahmed Elhassany, Thomas Graf, Ben Maddison,
+		Mukul Srivastava and Job Snijders for their valuable input.
+		The authors would also like to thank Mike Booth for their
+		review.
             </t>
     </section>
 

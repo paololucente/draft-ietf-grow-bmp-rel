@@ -5,12 +5,12 @@
 Global Routing Operations                                     P. Lucente
 Internet-Draft                                                C. Cardona
 Updates: 7854 (if approved)                                          NTT
-Intended status: Standards Track                           13 March 2026
-Expires: 14 September 2026
+Intended status: Standards Track                        2 September 2026
+Expires: 6 March 2027
 
 
        Logging of routing events in BGP Monitoring Protocol (BMP)
-                       draft-ietf-grow-bmp-rel-06
+                       draft-ietf-grow-bmp-rel-07
 
 Abstract
 
@@ -36,7 +36,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 14 September 2026.
+   This Internet-Draft will expire on 6 March 2027.
 
 Copyright Notice
 
@@ -53,9 +53,9 @@ Copyright Notice
 
 
 
-Lucente & Cardona       Expires 14 September 2026               [Page 1]
+Lucente & Cardona         Expires 6 March 2027                  [Page 1]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
    This document is subject to BCP 78 and the IETF Trust's Legal
@@ -98,7 +98,7 @@ Table of Contents
      7.4.  BMP Policy Discard TLV Registry . . . . . . . . . . . . .  12
      7.5.  BMP Validation State Change TLV Registry  . . . . . . . .  13
      7.6.  BMP Validation State Change Type Sub-TLV Registry . . . .  13
-     7.7.  BMP Validation State Change Reason Sub-TLV Registry . . .  13
+     7.7.  BMP Validation State Change Reason Sub-TLV Registry . . .  14
      7.8.  BMP Malformed Packet TLV Registry . . . . . . . . . . . .  14
    8.  References  . . . . . . . . . . . . . . . . . . . . . . . . .  14
    Appendix A.  Wire Format examples . . . . . . . . . . . . . . . .  16
@@ -109,9 +109,9 @@ Table of Contents
 
 
 
-Lucente & Cardona       Expires 14 September 2026               [Page 2]
+Lucente & Cardona         Expires 6 March 2027                  [Page 2]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
 1.  Introduction
@@ -165,9 +165,9 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 14 September 2026               [Page 3]
+Lucente & Cardona         Expires 6 March 2027                  [Page 3]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
    More specifically, the REL message is composed of the BMP Common
@@ -221,9 +221,9 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 14 September 2026               [Page 4]
+Lucente & Cardona         Expires 6 March 2027                  [Page 4]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
 3.2.1.  Routing and Validation Event Type
@@ -277,9 +277,9 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 14 September 2026               [Page 5]
+Lucente & Cardona         Expires 6 March 2027                  [Page 5]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
    Because the main purpose of the REL message is to log events at the
@@ -333,9 +333,9 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 14 September 2026               [Page 6]
+Lucente & Cardona         Expires 6 March 2027                  [Page 6]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
 3.5.1.  Event Reason TLV
@@ -389,9 +389,9 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 14 September 2026               [Page 7]
+Lucente & Cardona         Expires 6 March 2027                  [Page 7]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
 3.5.3.  Policy Discard TLV
@@ -430,6 +430,9 @@ Internet-Draft                   BMP REL                      March 2026
       update that introduced or updated a matching Route Origin
       Authorization (ROA).
 
+   *  Code = 4: RPKI Not Found.  The prefix validation state has
+      transitioned to RPKI 'Not Found'.
+
 3.5.4.1.  Reason Sub-TLV
 
    The Reason Sub-TLV aims at providing more information about the
@@ -440,15 +443,14 @@ Internet-Draft                   BMP REL                      March 2026
 
    *  Code = 0x02: Max Length Violation.
 
-   In this registry reason code 0 (zero) is reserved.
 
 
-
-
-Lucente & Cardona       Expires 14 September 2026               [Page 8]
+Lucente & Cardona         Expires 6 March 2027                  [Page 8]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
+
+   In this registry reason code 0 (zero) is reserved.
 
 3.5.4.2.  RPKI Cache Context Sub-TLV
 
@@ -499,11 +501,9 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-
-
-Lucente & Cardona       Expires 14 September 2026               [Page 9]
+Lucente & Cardona         Expires 6 March 2027                  [Page 9]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
 4.  Examples and use cases
@@ -557,9 +557,9 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 14 September 2026              [Page 10]
+Lucente & Cardona         Expires 6 March 2027                 [Page 10]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
    logging and route collection and, also in this case, reporting
@@ -613,9 +613,9 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 14 September 2026              [Page 11]
+Lucente & Cardona         Expires 6 March 2027                 [Page 11]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
    Values 0 through 16383 is to be assigned using the Standards Action
@@ -669,9 +669,9 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-Lucente & Cardona       Expires 14 September 2026              [Page 12]
+Lucente & Cardona         Expires 6 March 2027                 [Page 12]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
       Type = 1: String (UTF-8 policy name/reason)
@@ -712,23 +712,28 @@ Internet-Draft                   BMP REL                      March 2026
 
       Type = 3: RPKI Valid
 
+      Type = 4: RPKI Not Found
+
    Values 0 through 63 is to be assigned using the Standards Action
    policy as defined in Section 4.9 of [RFC8126]; values 64 through 127
    is to be assigned using the First Come First Served policy as defined
    in Section 4.4 of [RFC8126].  The upper bound of the registry is 255.
    Values 0 and 255 are Reserved.
 
+
+
+
+
+
+Lucente & Cardona         Expires 6 March 2027                 [Page 13]
+
+Internet-Draft                   BMP REL                  September 2026
+
+
 7.7.  BMP Validation State Change Reason Sub-TLV Registry
 
    The registry consists of a unsigned 8-bit code point and is defined
    in Section 3.5.4.1.  Initial allocations are as follows:
-
-
-
-Lucente & Cardona       Expires 14 September 2026              [Page 13]
-
-Internet-Draft                   BMP REL                      March 2026
-
 
    *  Code = 0x01: AS Origin Mismatch
 
@@ -767,40 +772,42 @@ Internet-Draft                   BMP REL                      March 2026
               Cardona, C., Lucente, P., Francois, P., Gu, Y., and T.
               Graf, "BMP Extension for Path Status TLV", Work in
               Progress, Internet-Draft, draft-ietf-grow-bmp-path-
-              marking-tlv-04, 25 August 2025,
+              marking-tlv-05, 15 May 2026,
               <https://datatracker.ietf.org/doc/html/draft-ietf-grow-
-              bmp-path-marking-tlv-04>.
+              bmp-path-marking-tlv-05>.
+
+
+
+
+
+
+Lucente & Cardona         Expires 6 March 2027                 [Page 14]
+
+Internet-Draft                   BMP REL                  September 2026
+
 
    [I-D.ietf-grow-bmp-tlv]
               Lucente, P., Gu, Y., Younsi, M., and P. Francois, "BMP v4:
               Extended TLV Support for BGP Monitoring Protocol (BMP)",
               Work in Progress, Internet-Draft, draft-ietf-grow-bmp-tlv-
-              20, 2 March 2026, <https://datatracker.ietf.org/doc/html/
-              draft-ietf-grow-bmp-tlv-20>.
-
-
-
-
-Lucente & Cardona       Expires 14 September 2026              [Page 14]
-
-Internet-Draft                   BMP REL                      March 2026
-
+              21, 21 July 2026, <https://datatracker.ietf.org/doc/html/
+              draft-ietf-grow-bmp-tlv-21>.
 
    [I-D.ietf-idr-bgp-model]
               Jethanandani, M., Patel, K., Hares, S., and J. Haas, "YANG
               Model for Border Gateway Protocol (BGP-4)", Work in
-              Progress, Internet-Draft, draft-ietf-idr-bgp-model-19, 2
-              March 2026, <https://datatracker.ietf.org/doc/html/draft-
-              ietf-idr-bgp-model-19>.
+              Progress, Internet-Draft, draft-ietf-idr-bgp-model-21, 14
+              August 2026, <https://datatracker.ietf.org/doc/html/draft-
+              ietf-idr-bgp-model-21>.
 
    [I-D.ietf-sidrops-aspa-verification]
               Azimov, A., Bogomazov, E., Bush, R., Patel, K., Snijders,
               J., and K. Sriram, "BGP AS_PATH Verification Based on
               Autonomous System Provider Authorization (ASPA) Objects",
               Work in Progress, Internet-Draft, draft-ietf-sidrops-aspa-
-              verification-24, 19 October 2025,
+              verification-28, 24 August 2026,
               <https://datatracker.ietf.org/doc/html/draft-ietf-sidrops-
-              aspa-verification-24>.
+              aspa-verification-28>.
 
    [RFC2119]  Bradner, S., "Key words for use in RFCs to Indicate
               Requirement Levels", BCP 14, RFC 2119,
@@ -827,20 +834,17 @@ Internet-Draft                   BMP REL                      March 2026
               RFC 8126, DOI 10.17487/RFC8126, June 2017,
               <https://www.rfc-editor.org/info/rfc8126>.
 
+
+
+
+Lucente & Cardona         Expires 6 March 2027                 [Page 15]
+
+Internet-Draft                   BMP REL                  September 2026
+
+
    [RFC8174]  Leiba, B., "Ambiguity of Uppercase vs Lowercase in RFC
               2119 Key Words", BCP 14, RFC 8174, DOI 10.17487/RFC8174,
               May 2017, <https://www.rfc-editor.org/info/rfc8174>.
-
-
-
-
-
-
-
-Lucente & Cardona       Expires 14 September 2026              [Page 15]
-
-Internet-Draft                   BMP REL                      March 2026
-
 
    [RFC8210]  Bush, R. and R. Austein, "The Resource Public Key
               Infrastructure (RPKI) to Router Protocol, Version 1",
@@ -886,18 +890,18 @@ Appendix A.  Wire Format examples
    |                       Per-Peer Header                         |
    +---------------------------------------------------------------+
    | Peer Type | Flags (V,A,...) | Peer Distinguisher              |
+
+
+
+Lucente & Cardona         Expires 6 March 2027                 [Page 16]
+
+Internet-Draft                   BMP REL                  September 2026
+
+
    +---------------------------------------------------------------+
    | Peer Address (IPv4 or IPv6)                                   |
    +---------------------------------------------------------------+
    | Peer AS                     |  Peer BGP ID                    |
-
-
-
-Lucente & Cardona       Expires 14 September 2026              [Page 16]
-
-Internet-Draft                   BMP REL                      March 2026
-
-
    +---------------------------------------------------------------+
    | Timestamp (seconds)                                           |
    +---------------------------------------------------------------+
@@ -945,13 +949,9 @@ Internet-Draft                   BMP REL                      March 2026
 
 
 
-
-
-
-
-Lucente & Cardona       Expires 14 September 2026              [Page 17]
+Lucente & Cardona         Expires 6 March 2027                 [Page 17]
 
-Internet-Draft                   BMP REL                      March 2026
+Internet-Draft                   BMP REL                  September 2026
 
 
    +---------------------------------------------------------------+
@@ -972,9 +972,9 @@ Internet-Draft                   BMP REL                      March 2026
 Acknowledgements
 
    The authors would like to thank Jeff Haas, Luuk Hendriks, Ruediger
-   Volk, Ahmed Elhassany, Thomas Graf, Ben Maddison and Mukul Srivastava
-   for their valuable input.  The authors would also like to thank Mike
-   Booth for his review.
+   Volk, Ahmed Elhassany, Thomas Graf, Ben Maddison, Mukul Srivastava
+   and Job Snijders for their valuable input.  The authors would also
+   like to thank Mike Booth for their review.
 
 Authors' Addresses
 
@@ -1005,4 +1005,4 @@ Authors' Addresses
 
 
 
-Lucente & Cardona       Expires 14 September 2026              [Page 18]
+Lucente & Cardona         Expires 6 March 2027                 [Page 18]
